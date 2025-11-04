@@ -256,7 +256,7 @@ input[type="text"]{width:100%;max-width:560px;padding:8px 10px;border:1px solid 
   <p><b>Вторая часть:</b> <span class="kv"><?= htmlspecialchars($second ?? '—') ?></span></p>
   <p><b>Объединённый ключ:</b> <span class="kv"><?= htmlspecialchars($joined ?? '—') ?></span></p>
   <?php if ($waiting): ?>
-    <p>⏳ Ждём части кода и ответ от API… страница обновляется автоматически.</p>
+    <p>Ждём части кода и ответ от API… страница обновляется автоматически.</p>
   <?php endif; ?>
   <?php if ($worker_log_tail): ?>
 <div class="card">
